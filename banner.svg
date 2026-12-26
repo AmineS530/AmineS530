@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="240" viewBox="0 0 1080 240" role="img" aria-labelledby="title">
+  <title id="title">Amine Sadik — Java backend and full-stack development</title>
+  <defs>
+    <radialGradient id="sky" cx="79%" cy="78%" r="68%">
+      <stop stop-color="#ff9067"/><stop offset=".28" stop-color="#8f5376"/>
+      <stop offset=".58" stop-color="#33335b"/><stop offset="1" stop-color="#10172d"/>
+    </radialGradient>
+    <linearGradient id="sun" x2="0" y2="1">
+      <stop stop-color="#fff2b8"/><stop offset="1" stop-color="#ff995e"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="1080" height="240" rx="18"/></clipPath>
+    <path id="star" d="M0-6 1-1 6 0 1 1 0 6-1 1-6 0-1-1Z"/>
+    <g id="tower">
+      <path d="M0 0h5v5h5V0h5v5h5V0h5v5h5V0h5l5 90h-45Z"/>
+      <path stroke="#ffbb80" stroke-width="3" d="M10 20v6m8-6v6m8-6v6m-8 12v9"/>
+    </g>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1080" height="240" fill="url(#sky)"/>
+    <g fill="#ffeac7">
+      <use href="#star" x="690" y="49"/><use href="#star" x="1008" y="37"/>
+      <use href="#star" x="578" y="86"/><use href="#star" x="759" y="93"/>
+      <path d="M525 33h2v2h-2zM637 69h3v3h-3zM751 29h2v2h-2zM902 54h3v3h-3zM944 26h2v2h-2zM967 84h3v3h-3zM1059 66h2v2h-2zM805 47h2v2h-2zM620 122h2v2h-2zM703 116h2v2h-2z"/>
+    </g>
+    <circle cx="851" cy="138" r="88" fill="#ffbf85" opacity=".08"/>
+    <circle cx="851" cy="138" r="73" fill="#ffbf85" opacity=".13"/>
+    <circle cx="851" cy="138" r="60" fill="url(#sun)"/>
+    <path fill="#91486a" d="M515 219 646 143 682 164 756 122 796 153 817 144 873 177 973 112 1005 133 1080 84V240H515Z"/>
+    <path fill="#563562" d="M428 240 618 168 644 181 706 151 760 181 801 163 875 197 1000 148 1080 162V240Z"/>
+    <path fill="#29274b" d="M205 240Q432 239 593 192T891 216L1080 128V240Z"/>
+    <g fill="#121932">
+      <use href="#tower" x="921" y="131"/><use href="#tower" x="992" y="106"/>
+      <path d="M863 217v-39h30v-19h43v-10h35v-16h40v11h43v29h26v67H863Z"/>
+      <path stroke="#ffbb80" stroke-width="4" d="M877 191v7m28-25v6m40-14v7m13-7v7m21-20v10m56-6v8"/>
+    </g>
+    <path fill="#0b1226" d="M0 215Q172 194 427 223T826 206Q962 166 1080 177V240H0Z"/>
+    <text x="54" y="64" fill="#8be9fd" font-family="Consolas,monospace" font-size="20" letter-spacing="2">~/AmineS530 <tspan fill="#ffb681">❯</tspan></text>
+    <text x="50" y="137" fill="#fff8ee" font-family="Arial, sans-serif" font-size="76" font-weight="bold" letter-spacing="-3">Amine Sadik</text>
+    <text x="54" y="178" fill="#d3dcfa" font-family="Arial, sans-serif" font-size="26">Java backend · Full-stack development</text>
+  </g>
+</svg>
